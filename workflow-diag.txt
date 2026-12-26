@@ -1,0 +1,29 @@
+===== LibWrt 云编译失败诊断 =====
+仓库   : SIMKim-SZ/LibWrt
+分支   : 24.10-nss
+提交   : 6914a10a5fa10f63e13a1ccad2e89e70a86f1174
+事件   : workflow_dispatch
+运行号 : 1   run_id=51961367786
+时间   : 2026-12-26 14:32:20 UTC
+
+----- 源码目录状态 -----
+drwxr-xr-x 17 runner runner 4096 Dec 26 22:32 /mnt/openwrt
+-rwxr-xr-x 1 runner runner 24300 Dec 26 22:32 /mnt/openwrt/scripts/feeds
+#!/usr/bin/env perl
+/home/runner/work/_temp/446bea30-0c09-4c79-9487-b18ebc825e89.sh: line 16: /mnt/openwrt/.config: No such file or directory
+.config 行数: NA
+
+----- 关键工具 -----
+make     /usr/bin/make
+gcc      /usr/bin/gcc
+g++      /usr/bin/g++
+perl     /usr/bin/perl
+patch    /usr/bin/patch
+gperf    /usr/bin/gperf
+rsync    /usr/bin/rsync
+unzip    /usr/bin/unzip
+xz       /usr/bin/xz
+zstd     /usr/local/bin/zstd
+ccache   /usr/bin/ccache
+
+----- 若编译步骤留下日志则附上尾部 -----
